@@ -1,8 +1,4 @@
-# URL Editor
-
 <p align="center">🔗 A browser extension to parse and edit urls.</p>
-
-<img src="https://github.com/Elgar17/url-editor/blob/master/assets/home.png">
 
 ## Download
 
